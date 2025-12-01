@@ -1,0 +1,19 @@
+landing_base: "dbfs:/FileStore/barath/landing"
+tables_base: "dbfs:/FileStore/barath/tables"
+
+order_relative_path: "order_json"
+payment_relative_path: "payment_json"
+customer_relative_path: "customer_json"
+
+bronze_order_table: "bronze_order"
+bronze_payment_table: "bronze_payment"
+bronze_customer_table: "bronze_customer"
+
+silver_order_payment_table: "silver_order_payment"
+silver_customer_order_table: "silver_customer_order"
+
+gold_payment_method_table: "gold_payment_method"
+gold_customer_avg_spend_table: "gold_customer_avg_spend"
+gold_avg_spend_city_table: "gold_avg_spend_city"
+gold_segment_count_table: "gold_segment_count"
+gold_city_daily_revenue_table: "gold_city_daily_revenue"

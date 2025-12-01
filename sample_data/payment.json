@@ -1,0 +1,16 @@
+[
+  {
+    "payment_id": "PAY001",
+    "order_id": "ORD001",
+    "amount_paid": 250.50,
+    "payment_method": "Credit Card",
+    "payment_date": "2024-12-01T10:35:00"
+  },
+  {
+    "payment_id": "PAY002",
+    "order_id": "ORD002",
+    "amount_paid": 50.00,
+    "payment_method": "UPI",
+    "payment_date": "2024-12-01T11:10:00"
+  }
+]

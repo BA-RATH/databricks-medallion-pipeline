@@ -1,0 +1,16 @@
+[
+  {
+    "order_id": "ORD001",
+    "customer_id": "CUST001",
+    "amount": 250.50,
+    "status": "Completed",
+    "order_date": "2024-12-01T10:25:00"
+  },
+  {
+    "order_id": "ORD002",
+    "customer_id": "CUST002",
+    "amount": 100.00,
+    "status": "Pending",
+    "order_date": "2024-12-01T11:00:00"
+  }
+]

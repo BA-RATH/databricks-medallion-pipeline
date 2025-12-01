@@ -1,0 +1,18 @@
+[
+  {
+    "customer_id": "CUST001",
+    "customer_name": "John Doe",
+    "city": "New York",
+    "email": "john.doe@example.com",
+    "phone_number": "555-1234",
+    "segment": "Premium"
+  },
+  {
+    "customer_id": "CUST002",
+    "customer_name": "Mary Smith",
+    "city": "Chicago",
+    "email": "mary.smith@example.com",
+    "phone_number": "555-5678",
+    "segment": "Standard"
+  }
+]
